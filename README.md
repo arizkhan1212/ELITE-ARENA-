@@ -1,0 +1,5 @@
+- App Name: ELITE ARENA
+- Theme: Royal Black & Gold UI
+- Tech Stack: HTML, CSS, JavaScript, PWA, and Firebase Firestore
+- Goal: Live web hosting via GitHub Pages and future mobile app packaging
+- 
